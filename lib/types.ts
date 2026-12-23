@@ -6,5 +6,5 @@ export type Property = {
   property_type: string; listing_type: "sale" | "rent"; price: number; area_value: number;
   area_unit: "sqft" | "sqyd" | "acre" | "cent"; city: string; locality: string | null;
   state: string; bedrooms: number | null; bathrooms: number | null; facing: string | null;
-  status: PropertyStatus; is_verified: boolean; created_at: string; amenities?: string[] | null; rejection_reason?: string | null; district?: string | null; postal_code?: string | null; owner_id: string;
+  status: PropertyStatus; is_verified: boolean; created_at: string; amenities?: string[] | null; rejection_reason?: string | null; district?: string | null; postal_code?: string | null; owner_id: string; 
 };
