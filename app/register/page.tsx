@@ -1,0 +1,2 @@
+import Link from "next/link";import {AuthForm} from "@/app/auth-form";
+export default function Register(){return <main className="container py-16"><h1 className="mb-3 text-center text-3xl font-extrabold text-[#10243a]">Create your account</h1><p className="mb-8 text-center text-sm text-slate-500">Join buyers, owners and agents on SmartProperty.</p><AuthForm mode="register"/><p className="mt-5 text-center text-sm text-slate-600">Already registered? <Link className="font-bold text-emerald-700" href="/login">Login</Link></p></main>}

@@ -1,0 +1,3 @@
+Replaced app/admin/properties/page.tsx. The original file logged `properties`, an undefined variable; the query result is stored in `rows`.
+
+Keep your existing .env.local file locally; it is intentionally not included in this archive.
