@@ -6,7 +6,7 @@ import { createClient } from "@/lib/supabase/client";
 
 const amenitiesList = ["Parking", "Lift", "Security", "Power backup", "Water supply", "Garden", "Gym", "Swimming pool", "Road access", "Compound wall"];
 
-type Existing = { id: string; title: string; description: string | null; category: string; property_type: string; listing_type: string; price: number; area_value: number; area_unit: string; state: string; district: string | null; city: string; locality: string | null; postal_code: string | null; bedrooms: number | null; bathrooms: number | null; facing: string | null; amenities: string[] };
+type Existing = { id: string; title: string; description: string | null; category: string; property_type: string; listing_type: string; price: number; area_value: number; area_unit: string; state: string; district?: string | null; city: string; locality: string | null; postal_code?: string | null; bedrooms: number | null; bathrooms: number | null; facing: string | null; amenities?: string[] | null;};
 export function PropertyForm({ initial }: { initial?: Existing }) {
   const router = useRouter();
   const [busy, setBusy] = useState(false);
